@@ -14,6 +14,7 @@
 
 - [webpulse-deploy-automation](https://github.com/jcscloud/webpulse-deploy-automation) : mise en ligne automatique du site (vérifications, GitHub, Cloudflare Pages)
 - [fix-formulaire-devis-envoi-email-automatique](https://github.com/jcscloud/fix-formulaire-devis-envoi-email-automatique) : formulaire de devis qui arrive automatiquement par e-mail
+- [webpulse-admin-securite-cloudflare-access](https://github.com/jcscloud/webpulse-admin-securite-cloudflare-access) : espace admin de contrôle de sécurité du site (Cloudflare Access, scan en lecture seule, rapport e-mail, visites sans cookie)
 
 ### 2. Vigie
 
@@ -25,7 +26,7 @@
 
 ### 4. VigieSécurity
 
-- [webpulse-admin-securite-cloudflare-access](https://github.com/jcscloud/webpulse-admin-securite-cloudflare-access) : espace admin de contrôle de sécurité du site (Cloudflare Access, scan en lecture seule, rapport e-mail, visites sans cookie)
+- [vigiesecurity](https://github.com/jcscloud/vigiesecurity) : robot qui surveille un site web jour et nuit et prévient par e-mail
 
 ### Autre projet
 
@@ -39,4 +40,4 @@ Trois projets séparés, chacun avec son rôle :
 |---|---|---|
 | [**Vigie**](https://github.com/jcscloud/vigie) | Les gens, sur leur téléphone | Repère les arnaques et les fuites de données |
 | [**VigieCert**](https://github.com/jcscloud/vigiecert) | Les sites web | Vérifie si un site est prêt pour 2027 ; il teste, il ne protège pas |
-| [**VigieSécurity**](https://github.com/jcscloud/webpulse-admin-securite-cloudflare-access) | Les sites web | Surveille le site jour et nuit et repère les robots malveillants (en mode observation pour l'instant) |
+| [**VigieSécurity**](https://github.com/jcscloud/vigiesecurity) | Les sites web | Surveille le site jour et nuit et repère les robots malveillants (en mode observation pour l'instant) |

@@ -10,12 +10,26 @@
 
 ## Projets
 
+### 1. Webpulse
+
 - [webpulse-deploy-automation](https://github.com/jcscloud/webpulse-deploy-automation) : mise en ligne automatique du site (vérifications, GitHub, Cloudflare Pages)
 - [fix-formulaire-devis-envoi-email-automatique](https://github.com/jcscloud/fix-formulaire-devis-envoi-email-automatique) : formulaire de devis qui arrive automatiquement par e-mail
+
+### 2. Vigie
+
 - [vigie](https://github.com/jcscloud/vigie) : robot qui signale les fuites de données
+
+### 3. VigieCert
+
 - [vigiecert](https://github.com/jcscloud/vigiecert) : appli qui teste si un site est prêt pour 2027 (fin de P-256 dans Chrome, connexions post-quantiques)
-- [jeu-roblox-debugging-bug-fixing](https://github.com/jcscloud/jeu-roblox-debugging-bug-fixing) : débogage d'un jeu Roblox
+
+### 4. VigieSécurity
+
 - [webpulse-admin-securite-cloudflare-access](https://github.com/jcscloud/webpulse-admin-securite-cloudflare-access) : espace admin de contrôle de sécurité du site (Cloudflare Access, scan en lecture seule, rapport e-mail, visites sans cookie)
+
+### Autre projet
+
+- [jeu-roblox-debugging-bug-fixing](https://github.com/jcscloud/jeu-roblox-debugging-bug-fixing) : débogage d'un jeu Roblox
 
 ## Mes 3 outils « Vigie »
 
@@ -24,5 +38,5 @@ Trois projets séparés, chacun avec son rôle :
 | Nom | Pour qui ? | Il fait quoi ? |
 |---|---|---|
 | [**Vigie**](https://github.com/jcscloud/vigie) | Les gens, sur leur téléphone | Repère les arnaques et les fuites de données |
-| [**VigieSécurity**](https://github.com/jcscloud/webpulse-admin-securite-cloudflare-access) | Les sites web | Surveille le site jour et nuit et repère les robots malveillants (en mode observation pour l'instant) |
 | [**VigieCert**](https://github.com/jcscloud/vigiecert) | Les sites web | Vérifie si un site est prêt pour 2027 ; il teste, il ne protège pas |
+| [**VigieSécurity**](https://github.com/jcscloud/webpulse-admin-securite-cloudflare-access) | Les sites web | Surveille le site jour et nuit et repère les robots malveillants (en mode observation pour l'instant) |
